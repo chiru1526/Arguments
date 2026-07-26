@@ -1,10 +1,10 @@
-def total_calc(bill,tip):
-   total = bill*(1+0.01*tip)
-   print("Total Amount=",total)
- 
-a=int(input("Enter Bill Amount: "))
-b=int(input("Enter Tip Percentage: "))
-total_calc(a,b) 
-
-    
-
+print("These are the marks of 5 students: ")
+marks=[27,50,45,38,40]
+a=0
+print(marks)
+for i in marks:
+    a=a+i
+print("Sum of marks=",a)
+print("Average marks=",a/len(marks))
+print("Lowest marks=",min(marks))
+print("Highest marks=",max(marks))
